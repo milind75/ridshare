@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     database_max_overflow: int = 20
     
     # API
-    api_title: str = "RideShare User Service"
+    api_title: str = "RideShare"
     api_version: str = "1.0.0"
     debug: bool = False
     
