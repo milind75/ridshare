@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+passlib>=1.7.4
+argon2-cffi
+python-jose[cryptography]
+python-dotenv
+pydantic
+pydantic-settings
+alembic
+email-validator
+httpx
+polyline
